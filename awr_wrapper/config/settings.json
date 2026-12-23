@@ -1,0 +1,10 @@
+{
+  "_comment": "All values marked ASSUMED are generic defaults, not measured data. Edit before trusting results.",
+  "rf_sweep_hz":  {"start": 1e7, "stop": 3e9, "points": 300},
+  "rc_sweep_hz":  {"start": 1,   "stop": 1e4, "points": 201},
+  "port_impedance_ohm": 50,
+  "bias_volts": [0, 1, 2, 3, 4],
+  "varactor_SMV1233": {"CJO_F": 4.12e-12, "VJ_V": 1.7, "M": 0.9, "CP_F": 0.7e-12, "RS_ohm": 1.2, "LS_H": 0.7e-9},
+  "parasitics_ASSUMED": {"cap_esr_ohm": 0.05, "cap_esl_h": 0.6e-9, "ind_series_r_ohm": 0.3},
+  "stackup_ASSUMED_for_EM": {"material": "FR4", "er": 4.4, "tand": 0.02, "height_mm": 1.6, "copper_um": 35}
+}
